@@ -1,0 +1,601 @@
+request_id,department,scheme,submission_date,complexity,processing_days,status,allocated_budget_inr,utilization_rate,citizen_satisfaction_1_to_5
+REQ0001,Social Welfare,Housing Assistance,2025-01-13,High,27,Approved,150444.83,0.814,4
+REQ0002,Social Welfare,Water Supply,2025-10-07,Low,10,Approved,64302.21,0.409,5
+REQ0003,Health,Pension Support,2025-11-05,Low,4,Approved,372208.83,0.792,4
+REQ0004,Rural Development,Health Coverage,2025-08-18,High,35,Approved,441185.14,0.828,5
+REQ0005,Health,Water Supply,2025-08-05,Medium,10,Approved,146891.19,0.831,4
+REQ0006,Revenue,Housing Assistance,2025-07-14,Low,5,Approved,204780.08,0.517,4
+REQ0007,Revenue,Water Supply,2025-08-24,High,27,Approved,465032.92,0.4,2
+REQ0008,Education,Water Supply,2025-11-13,Medium,3,Approved,367057.33,0.379,4
+REQ0009,Health,Scholarship Support,2025-02-10,Low,1,Pending,175088.12,0.75,3
+REQ0010,Education,Health Coverage,2025-07-09,Medium,7,Approved,170140.02,0.94,3
+REQ0011,Social Welfare,Housing Assistance,2025-11-08,High,32,Approved,378107.06,0.453,4
+REQ0012,Rural Development,Scholarship Support,2025-11-24,High,28,Approved,358076.41,0.881,3
+REQ0013,Revenue,Health Coverage,2025-01-17,Medium,12,Approved,79784.87,0.925,4
+REQ0014,Urban Administration,Water Supply,2025-06-11,Low,3,Approved,228034.36,0.926,4
+REQ0015,Rural Development,Health Coverage,2025-05-16,Low,6,Approved,302615.66,0.516,4
+REQ0016,Urban Administration,Rural Employment,2025-10-26,Medium,12,Approved,498796.6,0.437,5
+REQ0017,Rural Development,Housing Assistance,2025-01-25,Low,9,Approved,121991.9,0.779,3
+REQ0018,Urban Administration,Housing Assistance,2025-07-17,Medium,20,Approved,260622.45,0.508,3
+REQ0019,Urban Administration,Housing Assistance,2025-12-15,High,28,Approved,448154.8,0.823,2
+REQ0020,Social Welfare,Scholarship Support,2025-02-27,Medium,7,Approved,254175.67,0.951,4
+REQ0021,Social Welfare,Scholarship Support,2025-09-14,Low,10,Approved,97884.87,0.744,4
+REQ0022,Social Welfare,Pension Support,2025-11-08,Low,6,Approved,393129.86,0.69,4
+REQ0023,Urban Administration,Housing Assistance,2025-11-03,Medium,8,Approved,100340.48,0.579,3
+REQ0024,Education,Health Coverage,2025-01-30,Low,2,Pending,88544.05,0.656,4
+REQ0025,Revenue,Pension Support,2025-03-06,Low,9,Approved,476081.91,0.454,3
+REQ0026,Urban Administration,Pension Support,2025-08-05,Low,4,Pending,370827.04,0.601,3
+REQ0027,Social Welfare,Water Supply,2025-07-11,Medium,8,Pending,104451.89,0.492,3
+REQ0028,Education,Housing Assistance,2025-10-29,High,28,Approved,149097.82,0.395,5
+REQ0029,Social Welfare,Housing Assistance,2025-04-28,Low,2,Pending,81885.81,0.5,3
+REQ0030,Social Welfare,Rural Employment,2025-04-20,High,26,Approved,470981.41,0.71,5
+REQ0031,Rural Development,Health Coverage,2025-08-31,Medium,14,Approved,93618.87,0.622,4
+REQ0032,Rural Development,Rural Employment,2025-08-28,High,22,Approved,344054.97,0.757,3
+REQ0033,Revenue,Rural Employment,2025-06-23,Low,12,Approved,135594.01,0.633,5
+REQ0034,Rural Development,Health Coverage,2025-05-23,Medium,16,Approved,465469.52,0.629,5
+REQ0035,Urban Administration,Housing Assistance,2025-01-26,High,1,Pending,486048.32,0.934,2
+REQ0036,Health,Health Coverage,2025-07-28,Medium,14,Approved,439092.68,0.919,5
+REQ0037,Health,Rural Employment,2025-01-02,Medium,12,Approved,402831.77,0.637,5
+REQ0038,Rural Development,Water Supply,2025-10-12,High,14,Rejected,119658.57,0.537,4
+REQ0039,Revenue,Pension Support,2025-10-05,Low,8,Rejected,75724.37,0.718,3
+REQ0040,Urban Administration,Pension Support,2025-03-22,Low,2,Pending,433104.15,0.393,1
+REQ0041,Revenue,Water Supply,2025-05-01,Medium,13,Approved,450629.29,0.505,4
+REQ0042,Urban Administration,Housing Assistance,2025-11-14,Low,16,Approved,312652.53,0.679,4
+REQ0043,Education,Health Coverage,2025-12-09,High,18,Approved,169526.53,0.432,4
+REQ0044,Social Welfare,Scholarship Support,2025-08-23,Medium,2,Pending,54191.96,0.741,3
+REQ0045,Urban Administration,Housing Assistance,2025-02-07,High,24,Approved,169340.19,0.938,4
+REQ0046,Revenue,Health Coverage,2025-07-09,Medium,15,Approved,425185.23,0.793,5
+REQ0047,Urban Administration,Water Supply,2025-09-28,Low,5,Approved,299571.03,0.937,4
+REQ0048,Revenue,Health Coverage,2025-05-16,Low,6,Pending,119951.56,0.528,2
+REQ0049,Health,Water Supply,2025-06-25,Low,7,Rejected,433810.77,0.668,3
+REQ0050,Education,Housing Assistance,2025-02-17,High,23,Approved,174506.1,0.352,4
+REQ0051,Health,Water Supply,2025-05-15,Low,1,Rejected,298256.19,0.619,3
+REQ0052,Revenue,Housing Assistance,2025-02-08,High,9,Pending,66212.66,0.583,2
+REQ0053,Urban Administration,Health Coverage,2025-08-09,Low,8,Approved,214093.18,0.938,4
+REQ0054,Revenue,Scholarship Support,2025-04-18,High,35,Approved,96257.13,0.841,4
+REQ0055,Rural Development,Pension Support,2025-03-21,Low,3,Pending,446637.29,0.366,3
+REQ0056,Social Welfare,Scholarship Support,2025-07-30,High,4,Pending,170062.57,0.846,3
+REQ0057,Revenue,Rural Employment,2025-01-20,Medium,15,Approved,417463.97,0.64,5
+REQ0058,Education,Health Coverage,2025-04-25,Low,4,Approved,229309.69,0.526,4
+REQ0059,Revenue,Scholarship Support,2025-06-29,High,25,Approved,355783.15,0.882,3
+REQ0060,Education,Housing Assistance,2025-03-01,Medium,17,Approved,483140.44,0.517,5
+REQ0061,Revenue,Pension Support,2025-08-11,Medium,18,Rejected,191154.79,0.732,2
+REQ0062,Urban Administration,Housing Assistance,2025-07-17,High,34,Approved,69973.94,0.625,3
+REQ0063,Urban Administration,Pension Support,2025-12-18,High,4,Pending,213899.66,0.394,5
+REQ0064,Social Welfare,Scholarship Support,2025-11-16,Medium,9,Approved,106081.39,0.917,4
+REQ0065,Urban Administration,Scholarship Support,2025-12-08,Medium,16,Approved,363743.79,0.699,4
+REQ0066,Health,Rural Employment,2025-12-07,Medium,5,Approved,456262.5,0.738,4
+REQ0067,Education,Rural Employment,2025-10-08,Low,1,Approved,144582.21,0.845,4
+REQ0068,Urban Administration,Water Supply,2025-06-14,Medium,11,Approved,354032.25,0.672,5
+REQ0069,Social Welfare,Health Coverage,2025-12-04,Low,3,Approved,348734.23,0.74,4
+REQ0070,Revenue,Health Coverage,2025-12-11,Medium,19,Approved,139608.47,0.365,3
+REQ0071,Health,Rural Employment,2025-11-09,Low,7,Approved,448761.61,0.713,5
+REQ0072,Social Welfare,Water Supply,2025-07-16,Medium,5,Approved,116407.11,0.783,4
+REQ0073,Revenue,Rural Employment,2025-04-23,Low,9,Rejected,363160.3,0.643,4
+REQ0074,Urban Administration,Health Coverage,2025-03-04,Medium,9,Approved,259089.46,0.685,3
+REQ0075,Urban Administration,Pension Support,2025-06-12,Medium,18,Approved,373673.28,0.668,4
+REQ0076,Urban Administration,Rural Employment,2025-03-23,High,8,Pending,166636.2,0.506,3
+REQ0077,Social Welfare,Scholarship Support,2025-09-24,Medium,10,Approved,173568.85,0.399,4
+REQ0078,Education,Health Coverage,2025-05-20,Medium,13,Approved,293068.5,0.437,3
+REQ0079,Health,Rural Employment,2025-12-22,Low,15,Rejected,78902.98,0.607,3
+REQ0080,Urban Administration,Rural Employment,2025-08-01,Low,3,Approved,239064.58,0.92,5
+REQ0081,Urban Administration,Water Supply,2025-01-11,High,22,Approved,52653.24,0.572,5
+REQ0082,Rural Development,Rural Employment,2025-10-03,High,33,Rejected,409940.68,0.916,2
+REQ0083,Rural Development,Health Coverage,2025-05-20,Medium,21,Approved,224985.74,0.771,4
+REQ0084,Rural Development,Water Supply,2025-03-26,Medium,10,Pending,290355.63,0.921,5
+REQ0085,Urban Administration,Pension Support,2025-12-06,Low,7,Approved,242875.75,0.896,3
+REQ0086,Health,Housing Assistance,2025-05-14,Medium,8,Approved,254614.7,0.563,3
+REQ0087,Rural Development,Scholarship Support,2025-08-04,Medium,16,Rejected,261638.08,0.822,3
+REQ0088,Revenue,Scholarship Support,2025-04-25,High,27,Approved,480778.52,0.375,5
+REQ0089,Revenue,Health Coverage,2025-04-13,Low,8,Approved,157345.22,0.648,5
+REQ0090,Revenue,Pension Support,2025-04-22,Medium,13,Rejected,395104.14,0.456,5
+REQ0091,Urban Administration,Water Supply,2025-02-28,Low,2,Pending,310408.13,0.935,2
+REQ0092,Urban Administration,Water Supply,2025-07-12,Medium,4,Pending,84198.42,0.785,3
+REQ0093,Social Welfare,Health Coverage,2025-02-22,High,23,Rejected,432631.96,0.728,4
+REQ0094,Revenue,Pension Support,2025-01-22,Medium,17,Approved,347684.6,0.393,4
+REQ0095,Social Welfare,Scholarship Support,2025-01-07,Medium,9,Rejected,97492.49,0.955,2
+REQ0096,Social Welfare,Rural Employment,2025-12-29,Low,4,Approved,380207.89,0.958,5
+REQ0097,Education,Pension Support,2025-10-03,Medium,13,Approved,421580.57,0.723,3
+REQ0098,Education,Health Coverage,2025-02-14,Medium,4,Pending,387714.33,0.709,3
+REQ0099,Social Welfare,Rural Employment,2025-06-22,Low,2,Approved,196256.38,0.657,4
+REQ0100,Education,Scholarship Support,2025-06-24,Medium,5,Pending,300105.96,0.675,2
+REQ0101,Health,Housing Assistance,2025-05-04,High,25,Approved,299829.3,0.501,4
+REQ0102,Rural Development,Water Supply,2025-12-31,Medium,22,Approved,57759.47,0.535,5
+REQ0103,Rural Development,Water Supply,2025-05-05,Medium,10,Approved,216059.2,0.699,3
+REQ0104,Education,Rural Employment,2025-10-09,Medium,14,Approved,254185.37,0.543,4
+REQ0105,Health,Housing Assistance,2025-04-09,Medium,15,Approved,291138.78,0.83,5
+REQ0106,Health,Health Coverage,2025-04-21,High,26,Approved,376063.25,0.965,5
+REQ0107,Urban Administration,Pension Support,2025-05-25,Low,13,Rejected,183310.91,0.577,4
+REQ0108,Education,Housing Assistance,2025-12-29,High,21,Approved,70482.07,0.384,5
+REQ0109,Education,Water Supply,2025-03-06,High,8,Pending,96164.44,0.358,3
+REQ0110,Education,Rural Employment,2025-09-03,Medium,9,Approved,484473.94,0.509,4
+REQ0111,Rural Development,Housing Assistance,2025-02-03,Medium,28,Approved,309659.52,0.782,3
+REQ0112,Health,Health Coverage,2025-10-16,Medium,16,Approved,161685.93,0.702,3
+REQ0113,Rural Development,Pension Support,2025-11-02,High,25,Approved,285157.64,0.634,5
+REQ0114,Rural Development,Scholarship Support,2025-10-29,Medium,17,Approved,329462.29,0.734,3
+REQ0115,Social Welfare,Housing Assistance,2025-04-17,High,21,Approved,347192.66,0.449,5
+REQ0116,Health,Pension Support,2025-02-08,Low,2,Approved,252726.67,0.724,4
+REQ0117,Education,Housing Assistance,2025-04-29,Medium,12,Rejected,366344.4,0.636,2
+REQ0118,Social Welfare,Health Coverage,2025-05-16,High,35,Approved,411757.56,0.475,5
+REQ0119,Revenue,Pension Support,2025-04-26,High,15,Approved,169534.61,0.44,4
+REQ0120,Revenue,Health Coverage,2025-06-07,High,22,Rejected,306143.17,0.532,4
+REQ0121,Revenue,Rural Employment,2025-12-19,Medium,11,Rejected,474204.31,0.665,3
+REQ0122,Rural Development,Rural Employment,2025-02-11,High,30,Approved,244412.9,0.553,5
+REQ0123,Education,Housing Assistance,2025-02-16,Low,1,Pending,314205.32,0.363,3
+REQ0124,Social Welfare,Scholarship Support,2025-10-23,Low,4,Rejected,128835.83,0.677,2
+REQ0125,Rural Development,Scholarship Support,2025-04-03,High,36,Approved,416410.23,0.961,4
+REQ0126,Rural Development,Scholarship Support,2025-07-29,Medium,10,Approved,97069.95,0.451,5
+REQ0127,Rural Development,Water Supply,2025-09-11,Medium,27,Approved,230203.51,0.829,5
+REQ0128,Revenue,Rural Employment,2025-02-15,Medium,7,Approved,102164.72,0.837,4
+REQ0129,Urban Administration,Housing Assistance,2025-12-03,High,33,Approved,74391.84,0.677,3
+REQ0130,Urban Administration,Rural Employment,2025-11-17,Medium,18,Rejected,141601.21,0.696,4
+REQ0131,Education,Rural Employment,2025-12-24,Medium,7,Approved,487916.07,0.734,4
+REQ0132,Health,Water Supply,2025-03-23,Medium,1,Approved,298513.13,0.409,3
+REQ0133,Revenue,Rural Employment,2025-03-02,High,24,Rejected,274268.98,0.801,2
+REQ0134,Urban Administration,Water Supply,2025-05-20,Medium,24,Rejected,491110.08,0.504,2
+REQ0135,Urban Administration,Health Coverage,2025-07-16,Low,6,Pending,385831.65,0.436,3
+REQ0136,Revenue,Scholarship Support,2025-08-01,Medium,9,Pending,170227.7,0.352,2
+REQ0137,Social Welfare,Scholarship Support,2025-10-28,High,8,Pending,439367.27,0.631,3
+REQ0138,Rural Development,Scholarship Support,2025-06-20,High,23,Rejected,219744.52,0.938,3
+REQ0139,Health,Water Supply,2025-05-03,High,24,Approved,435205.84,0.609,4
+REQ0140,Education,Water Supply,2025-08-31,High,7,Pending,223735.44,0.768,3
+REQ0141,Social Welfare,Health Coverage,2025-09-11,Low,7,Approved,484409.12,0.559,5
+REQ0142,Revenue,Rural Employment,2025-02-21,High,1,Pending,375099.72,0.608,2
+REQ0143,Social Welfare,Health Coverage,2025-02-08,Medium,24,Rejected,169260.25,0.743,1
+REQ0144,Rural Development,Water Supply,2025-02-11,Medium,9,Pending,221004.23,0.549,3
+REQ0145,Social Welfare,Rural Employment,2025-10-05,Low,8,Approved,155646.61,0.781,4
+REQ0146,Education,Health Coverage,2025-02-16,Medium,2,Pending,249655.35,0.787,3
+REQ0147,Revenue,Housing Assistance,2025-06-16,Low,5,Approved,218678.49,0.442,5
+REQ0148,Urban Administration,Rural Employment,2025-10-17,High,28,Rejected,126492.64,0.4,2
+REQ0149,Rural Development,Pension Support,2025-12-16,Low,14,Approved,312420.71,0.496,4
+REQ0150,Social Welfare,Scholarship Support,2025-08-24,Medium,18,Approved,454508.84,0.643,5
+REQ0151,Education,Water Supply,2025-10-07,Low,1,Approved,475356.04,0.972,4
+REQ0152,Education,Water Supply,2025-08-06,High,26,Approved,430386.77,0.476,4
+REQ0153,Rural Development,Rural Employment,2025-02-24,Low,9,Approved,211531.62,0.536,4
+REQ0154,Social Welfare,Scholarship Support,2025-01-12,High,31,Approved,53644.08,0.895,4
+REQ0155,Social Welfare,Housing Assistance,2025-11-07,High,27,Approved,456869.88,0.53,4
+REQ0156,Health,Pension Support,2025-06-30,Low,4,Approved,329401.02,0.777,5
+REQ0157,Social Welfare,Water Supply,2025-12-15,Low,11,Approved,456531.67,0.757,5
+REQ0158,Education,Rural Employment,2025-01-18,High,29,Approved,109135.31,0.923,4
+REQ0159,Education,Water Supply,2025-08-01,Low,8,Approved,403930.76,0.902,4
+REQ0160,Education,Pension Support,2025-09-14,Medium,13,Rejected,165636.54,0.87,3
+REQ0161,Rural Development,Scholarship Support,2025-06-23,Low,10,Approved,83884.71,0.825,4
+REQ0162,Health,Water Supply,2025-12-12,Medium,8,Pending,214598.77,0.848,5
+REQ0163,Revenue,Scholarship Support,2025-10-02,Low,2,Approved,352772.77,0.774,3
+REQ0164,Urban Administration,Rural Employment,2025-11-23,Medium,21,Approved,155219.86,0.366,5
+REQ0165,Urban Administration,Scholarship Support,2025-11-09,Low,12,Approved,335931.77,0.642,5
+REQ0166,Social Welfare,Scholarship Support,2025-11-29,Medium,13,Approved,70406.06,0.373,3
+REQ0167,Rural Development,Housing Assistance,2025-02-19,Low,3,Pending,224890.62,0.584,2
+REQ0168,Social Welfare,Water Supply,2025-10-04,Medium,18,Approved,376969.62,0.908,4
+REQ0169,Social Welfare,Housing Assistance,2025-09-08,High,20,Approved,478184.69,0.371,4
+REQ0170,Education,Health Coverage,2025-08-16,Medium,6,Pending,94709.58,0.782,3
+REQ0171,Urban Administration,Water Supply,2025-07-03,Low,4,Approved,135413.85,0.427,4
+REQ0172,Rural Development,Housing Assistance,2025-12-06,Low,11,Approved,318715.68,0.363,4
+REQ0173,Education,Health Coverage,2025-03-06,High,20,Approved,423418.03,0.699,4
+REQ0174,Urban Administration,Health Coverage,2025-04-30,Medium,8,Rejected,404889.69,0.725,2
+REQ0175,Education,Health Coverage,2025-03-08,High,19,Approved,128523.7,0.766,4
+REQ0176,Revenue,Health Coverage,2025-01-08,Medium,16,Rejected,157069.22,0.554,4
+REQ0177,Health,Scholarship Support,2025-01-27,Low,10,Rejected,286738.49,0.82,3
+REQ0178,Rural Development,Rural Employment,2025-07-05,High,27,Approved,253402.44,0.49,3
+REQ0179,Urban Administration,Housing Assistance,2025-12-04,High,26,Approved,339503.31,0.37,4
+REQ0180,Rural Development,Rural Employment,2025-08-07,High,29,Approved,370580.59,0.629,3
+REQ0181,Revenue,Scholarship Support,2025-11-08,Low,10,Approved,173757.2,0.749,5
+REQ0182,Urban Administration,Water Supply,2025-06-16,Medium,9,Pending,182703.99,0.668,3
+REQ0183,Rural Development,Housing Assistance,2025-12-26,Low,9,Pending,374377.96,0.485,3
+REQ0184,Rural Development,Health Coverage,2025-07-31,Medium,18,Rejected,229428.58,0.81,3
+REQ0185,Education,Rural Employment,2025-06-10,High,23,Approved,479116.63,0.783,3
+REQ0186,Rural Development,Housing Assistance,2025-02-16,Low,10,Approved,93453.99,0.815,4
+REQ0187,Health,Pension Support,2025-01-31,High,9,Pending,198340.69,0.427,4
+REQ0188,Education,Water Supply,2025-08-05,High,33,Approved,179433.23,0.547,3
+REQ0189,Revenue,Pension Support,2025-09-17,Low,12,Approved,266985.23,0.884,4
+REQ0190,Education,Pension Support,2025-07-08,Low,15,Rejected,308345.0,0.859,2
+REQ0191,Urban Administration,Pension Support,2025-11-11,High,22,Approved,61814.22,0.935,4
+REQ0192,Social Welfare,Scholarship Support,2025-01-15,Low,1,Approved,393084.28,0.931,4
+REQ0193,Education,Housing Assistance,2025-04-03,Low,1,Approved,230352.95,0.439,4
+REQ0194,Social Welfare,Housing Assistance,2025-02-16,High,26,Approved,219287.48,0.636,5
+REQ0195,Health,Scholarship Support,2025-06-09,High,28,Approved,473633.34,0.726,4
+REQ0196,Revenue,Health Coverage,2025-03-22,High,21,Approved,86711.69,0.629,4
+REQ0197,Rural Development,Rural Employment,2025-11-07,Medium,10,Approved,147006.03,0.673,5
+REQ0198,Education,Rural Employment,2025-02-26,Medium,17,Approved,316910.41,0.682,4
+REQ0199,Education,Housing Assistance,2025-04-23,Medium,1,Pending,53459.19,0.54,4
+REQ0200,Health,Health Coverage,2025-05-11,Medium,12,Approved,53478.46,0.821,5
+REQ0201,Health,Health Coverage,2025-07-14,High,16,Rejected,275118.06,0.875,3
+REQ0202,Education,Housing Assistance,2025-07-23,High,23,Approved,58433.69,0.93,4
+REQ0203,Education,Pension Support,2025-08-08,High,20,Approved,338063.75,0.532,4
+REQ0204,Rural Development,Housing Assistance,2025-06-16,Low,4,Rejected,328156.37,0.874,3
+REQ0205,Education,Housing Assistance,2025-08-12,Low,5,Approved,314992.08,0.68,4
+REQ0206,Rural Development,Scholarship Support,2025-06-23,Low,13,Approved,125659.72,0.672,3
+REQ0207,Revenue,Pension Support,2025-09-19,Low,1,Pending,207994.88,0.954,4
+REQ0208,Social Welfare,Health Coverage,2025-05-01,Low,8,Approved,138772.31,0.73,3
+REQ0209,Social Welfare,Housing Assistance,2025-04-01,High,32,Approved,389500.62,0.829,4
+REQ0210,Rural Development,Water Supply,2025-10-17,High,33,Approved,331034.8,0.894,4
+REQ0211,Social Welfare,Scholarship Support,2025-03-19,Medium,24,Approved,248993.63,0.541,5
+REQ0212,Education,Pension Support,2025-01-29,Medium,10,Approved,189683.53,0.635,5
+REQ0213,Revenue,Scholarship Support,2025-05-27,Low,11,Approved,489815.84,0.407,5
+REQ0214,Urban Administration,Pension Support,2025-07-16,Medium,11,Approved,479404.16,0.816,5
+REQ0215,Revenue,Rural Employment,2025-10-20,High,31,Approved,322252.63,0.666,3
+REQ0216,Revenue,Rural Employment,2025-02-22,Medium,2,Pending,277047.05,0.459,1
+REQ0217,Health,Water Supply,2025-08-13,Medium,11,Approved,324412.43,0.579,5
+REQ0218,Education,Rural Employment,2025-07-29,Medium,19,Approved,73564.48,0.747,4
+REQ0219,Education,Housing Assistance,2025-06-18,Low,13,Approved,223953.89,0.509,3
+REQ0220,Social Welfare,Pension Support,2025-03-18,Medium,5,Approved,348625.45,0.928,4
+REQ0221,Education,Water Supply,2025-12-24,High,24,Approved,317768.55,0.941,4
+REQ0222,Education,Pension Support,2025-07-12,High,12,Rejected,415933.15,0.772,3
+REQ0223,Social Welfare,Water Supply,2025-09-27,Low,1,Approved,240532.86,0.578,5
+REQ0224,Education,Scholarship Support,2025-04-03,Low,6,Approved,394770.29,0.471,3
+REQ0225,Health,Health Coverage,2025-02-09,Medium,10,Rejected,95513.34,0.836,2
+REQ0226,Social Welfare,Pension Support,2025-01-20,High,24,Approved,394838.42,0.433,5
+REQ0227,Rural Development,Health Coverage,2025-03-25,Low,5,Rejected,396994.02,0.86,3
+REQ0228,Health,Water Supply,2025-08-13,Low,3,Approved,354363.31,0.5,3
+REQ0229,Rural Development,Pension Support,2025-05-26,High,27,Rejected,155301.32,0.501,2
+REQ0230,Rural Development,Health Coverage,2025-07-08,High,8,Pending,257755.99,0.528,2
+REQ0231,Rural Development,Pension Support,2025-09-28,Medium,4,Pending,410566.65,0.437,3
+REQ0232,Education,Housing Assistance,2025-11-25,Medium,8,Pending,470432.1,0.798,3
+REQ0233,Urban Administration,Housing Assistance,2025-05-26,Low,8,Rejected,172756.08,0.92,3
+REQ0234,Health,Rural Employment,2025-02-16,Low,9,Rejected,448083.4,0.936,4
+REQ0235,Rural Development,Housing Assistance,2025-07-22,High,25,Approved,223774.75,0.401,4
+REQ0236,Health,Housing Assistance,2025-06-13,Low,4,Rejected,342482.31,0.849,1
+REQ0237,Health,Housing Assistance,2025-05-27,Medium,5,Rejected,112456.71,0.794,4
+REQ0238,Rural Development,Pension Support,2025-01-03,Low,18,Approved,147044.64,0.444,4
+REQ0239,Social Welfare,Pension Support,2025-09-28,Medium,16,Approved,179645.71,0.54,4
+REQ0240,Revenue,Health Coverage,2025-08-03,High,41,Rejected,255701.13,0.42,4
+REQ0241,Rural Development,Pension Support,2025-10-02,Low,9,Approved,308771.36,0.803,3
+REQ0242,Education,Rural Employment,2025-01-01,High,14,Approved,306798.67,0.468,4
+REQ0243,Social Welfare,Housing Assistance,2025-09-26,Medium,10,Approved,286726.75,0.67,3
+REQ0244,Urban Administration,Pension Support,2025-01-11,Medium,1,Pending,336051.86,0.968,2
+REQ0245,Education,Water Supply,2025-01-09,Medium,20,Rejected,205161.12,0.812,4
+REQ0246,Social Welfare,Housing Assistance,2025-10-25,High,24,Rejected,110034.32,0.572,4
+REQ0247,Education,Water Supply,2025-03-31,High,23,Approved,362925.16,0.748,3
+REQ0248,Health,Housing Assistance,2025-08-23,Low,13,Approved,69712.82,0.476,4
+REQ0249,Revenue,Scholarship Support,2025-06-08,High,20,Approved,416932.74,0.648,4
+REQ0250,Revenue,Water Supply,2025-04-08,Medium,10,Approved,401378.71,0.895,3
+REQ0251,Education,Scholarship Support,2025-03-05,Medium,16,Approved,230009.8,0.627,5
+REQ0252,Rural Development,Scholarship Support,2025-04-06,Medium,10,Rejected,215306.12,0.852,3
+REQ0253,Education,Housing Assistance,2025-08-06,Low,1,Approved,497794.17,0.464,4
+REQ0254,Education,Scholarship Support,2025-02-22,Low,2,Approved,183037.98,0.631,3
+REQ0255,Social Welfare,Rural Employment,2025-03-27,High,25,Approved,251208.35,0.808,3
+REQ0256,Education,Pension Support,2025-08-11,Medium,13,Approved,406165.02,0.386,4
+REQ0257,Social Welfare,Water Supply,2025-07-27,Medium,12,Approved,387454.09,0.451,3
+REQ0258,Revenue,Health Coverage,2025-11-08,High,23,Rejected,65659.53,0.392,4
+REQ0259,Social Welfare,Scholarship Support,2025-07-05,Medium,1,Pending,322292.67,0.778,2
+REQ0260,Education,Scholarship Support,2025-08-16,Low,5,Approved,288256.95,0.601,5
+REQ0261,Social Welfare,Scholarship Support,2025-05-08,Low,1,Approved,133721.62,0.676,4
+REQ0262,Urban Administration,Housing Assistance,2025-05-15,Medium,12,Rejected,146556.69,0.735,3
+REQ0263,Social Welfare,Rural Employment,2025-04-13,Low,3,Approved,83323.42,0.459,3
+REQ0264,Social Welfare,Rural Employment,2025-02-14,High,6,Pending,350527.91,0.797,3
+REQ0265,Urban Administration,Pension Support,2025-05-29,Medium,3,Pending,407163.37,0.671,2
+REQ0266,Revenue,Health Coverage,2025-03-13,Low,11,Rejected,61827.81,0.699,2
+REQ0267,Education,Rural Employment,2025-10-10,Low,4,Approved,88796.97,0.545,3
+REQ0268,Social Welfare,Water Supply,2025-09-03,High,21,Approved,234245.09,0.712,4
+REQ0269,Health,Scholarship Support,2025-11-25,Low,1,Approved,356049.05,0.567,4
+REQ0270,Urban Administration,Water Supply,2025-10-28,Low,14,Rejected,108064.83,0.667,3
+REQ0271,Revenue,Housing Assistance,2025-09-23,Low,12,Approved,122885.13,0.939,3
+REQ0272,Health,Scholarship Support,2025-09-23,Medium,15,Rejected,162772.39,0.75,4
+REQ0273,Urban Administration,Scholarship Support,2025-03-06,High,14,Approved,290065.11,0.667,3
+REQ0274,Health,Pension Support,2025-10-25,Low,8,Approved,331015.63,0.918,4
+REQ0275,Education,Pension Support,2025-01-22,Low,6,Approved,476846.08,0.836,4
+REQ0276,Education,Water Supply,2025-04-18,High,23,Approved,337546.04,0.664,4
+REQ0277,Social Welfare,Pension Support,2025-05-29,High,8,Pending,160195.06,0.859,3
+REQ0278,Rural Development,Scholarship Support,2025-08-21,Low,11,Rejected,121136.2,0.612,3
+REQ0279,Rural Development,Health Coverage,2025-06-24,High,25,Approved,437668.28,0.551,4
+REQ0280,Education,Rural Employment,2025-03-08,Medium,13,Approved,97782.77,0.502,4
+REQ0281,Revenue,Scholarship Support,2025-08-19,Low,9,Approved,72772.38,0.946,5
+REQ0282,Urban Administration,Rural Employment,2025-05-08,Low,13,Rejected,470188.19,0.804,3
+REQ0283,Health,Health Coverage,2025-09-13,High,30,Approved,445584.05,0.663,4
+REQ0284,Revenue,Rural Employment,2025-09-16,Medium,4,Pending,312504.85,0.381,2
+REQ0285,Education,Rural Employment,2025-11-02,High,13,Approved,178586.77,0.355,4
+REQ0286,Revenue,Rural Employment,2025-03-10,Medium,15,Rejected,393735.54,0.581,4
+REQ0287,Rural Development,Housing Assistance,2025-10-19,High,29,Approved,298950.32,0.396,4
+REQ0288,Urban Administration,Rural Employment,2025-10-09,Medium,20,Rejected,330458.71,0.735,1
+REQ0289,Health,Housing Assistance,2025-07-21,Medium,14,Rejected,202588.38,0.942,4
+REQ0290,Health,Health Coverage,2025-11-05,High,16,Approved,68114.71,0.375,5
+REQ0291,Social Welfare,Scholarship Support,2025-08-31,High,26,Approved,322817.24,0.675,4
+REQ0292,Education,Pension Support,2025-06-13,Low,8,Approved,327425.22,0.881,5
+REQ0293,Urban Administration,Scholarship Support,2025-09-17,High,27,Approved,368932.91,0.539,4
+REQ0294,Revenue,Scholarship Support,2025-06-19,High,23,Approved,237443.12,0.544,3
+REQ0295,Social Welfare,Water Supply,2025-11-19,Low,11,Approved,169488.7,0.763,3
+REQ0296,Urban Administration,Pension Support,2025-04-27,High,27,Approved,266201.95,0.68,4
+REQ0297,Social Welfare,Pension Support,2025-07-14,Low,9,Rejected,158988.45,0.711,3
+REQ0298,Social Welfare,Housing Assistance,2025-04-08,Low,12,Approved,238451.13,0.61,4
+REQ0299,Health,Rural Employment,2025-09-14,High,1,Pending,367598.85,0.677,2
+REQ0300,Urban Administration,Scholarship Support,2025-12-06,Medium,13,Approved,191188.67,0.459,4
+REQ0301,Urban Administration,Scholarship Support,2025-10-07,Medium,19,Approved,440444.48,0.779,3
+REQ0302,Social Welfare,Scholarship Support,2025-11-09,Medium,18,Approved,160933.61,0.702,5
+REQ0303,Health,Scholarship Support,2025-05-28,High,26,Approved,367244.72,0.55,5
+REQ0304,Education,Pension Support,2025-05-21,Medium,8,Approved,354480.01,0.589,3
+REQ0305,Rural Development,Scholarship Support,2025-03-16,Medium,8,Approved,479891.17,0.4,5
+REQ0306,Rural Development,Water Supply,2025-05-12,High,31,Approved,140930.6,0.689,4
+REQ0307,Urban Administration,Water Supply,2025-05-20,Low,10,Approved,383400.94,0.501,3
+REQ0308,Revenue,Water Supply,2025-09-29,Low,20,Approved,73621.0,0.61,4
+REQ0309,Social Welfare,Rural Employment,2025-02-21,High,25,Rejected,52331.65,0.697,4
+REQ0310,Health,Rural Employment,2025-12-01,Medium,15,Approved,139755.19,0.957,4
+REQ0311,Education,Scholarship Support,2025-11-27,Low,1,Pending,343534.43,0.496,3
+REQ0312,Social Welfare,Water Supply,2025-01-20,Low,16,Approved,426922.2,0.938,5
+REQ0313,Revenue,Rural Employment,2025-09-11,Low,5,Pending,444534.43,0.356,3
+REQ0314,Urban Administration,Pension Support,2025-02-24,Medium,11,Approved,495094.76,0.692,4
+REQ0315,Rural Development,Health Coverage,2025-09-16,Medium,17,Approved,413966.25,0.558,5
+REQ0316,Social Welfare,Rural Employment,2025-11-28,Medium,5,Rejected,56337.89,0.562,4
+REQ0317,Education,Pension Support,2025-12-12,Low,4,Approved,435265.93,0.915,4
+REQ0318,Rural Development,Pension Support,2025-06-17,Low,4,Approved,92923.3,0.968,3
+REQ0319,Rural Development,Scholarship Support,2025-05-08,Low,14,Approved,155984.56,0.825,4
+REQ0320,Education,Scholarship Support,2025-10-26,High,16,Approved,167698.92,0.577,3
+REQ0321,Health,Housing Assistance,2025-12-08,Low,4,Approved,121872.57,0.782,5
+REQ0322,Social Welfare,Scholarship Support,2025-12-20,Low,5,Approved,473286.03,0.582,3
+REQ0323,Health,Health Coverage,2025-03-10,Medium,11,Approved,386480.68,0.732,4
+REQ0324,Rural Development,Water Supply,2025-10-09,Medium,3,Rejected,410897.75,0.87,3
+REQ0325,Health,Water Supply,2025-11-02,Low,4,Approved,287677.91,0.578,5
+REQ0326,Urban Administration,Housing Assistance,2025-02-01,High,4,Pending,307715.75,0.444,4
+REQ0327,Education,Pension Support,2025-08-15,Low,3,Rejected,372613.08,0.658,2
+REQ0328,Urban Administration,Rural Employment,2025-01-29,Medium,28,Approved,236941.06,0.705,4
+REQ0329,Urban Administration,Rural Employment,2025-12-11,Medium,16,Rejected,228176.92,0.864,3
+REQ0330,Social Welfare,Health Coverage,2025-10-24,Low,7,Approved,205037.99,0.39,4
+REQ0331,Revenue,Housing Assistance,2025-08-30,Low,5,Approved,130991.6,0.435,4
+REQ0332,Social Welfare,Water Supply,2025-11-27,Medium,13,Approved,451100.12,0.633,4
+REQ0333,Rural Development,Rural Employment,2025-02-11,High,9,Pending,109845.41,0.892,3
+REQ0334,Revenue,Health Coverage,2025-10-03,Medium,13,Approved,377536.16,0.49,5
+REQ0335,Revenue,Housing Assistance,2025-06-02,Medium,1,Approved,295000.4,0.685,5
+REQ0336,Health,Health Coverage,2025-08-24,Medium,19,Approved,134816.2,0.901,2
+REQ0337,Revenue,Housing Assistance,2025-12-05,Medium,13,Approved,471307.07,0.91,4
+REQ0338,Health,Health Coverage,2025-02-04,Low,1,Approved,250898.48,0.773,3
+REQ0339,Revenue,Health Coverage,2025-01-23,Medium,9,Approved,292891.91,0.825,5
+REQ0340,Revenue,Health Coverage,2025-09-15,Medium,19,Approved,462378.66,0.713,5
+REQ0341,Urban Administration,Pension Support,2025-12-11,Medium,19,Approved,444316.24,0.971,3
+REQ0342,Urban Administration,Health Coverage,2025-07-31,Medium,13,Approved,300523.15,0.723,4
+REQ0343,Social Welfare,Health Coverage,2025-11-17,High,18,Approved,273029.35,0.963,5
+REQ0344,Social Welfare,Water Supply,2025-07-15,High,23,Approved,237346.09,0.444,4
+REQ0345,Rural Development,Health Coverage,2025-10-03,Medium,20,Approved,151405.05,0.89,4
+REQ0346,Health,Rural Employment,2025-01-30,High,22,Approved,237428.54,0.684,5
+REQ0347,Rural Development,Health Coverage,2025-05-11,Low,4,Approved,85581.7,0.633,4
+REQ0348,Education,Housing Assistance,2025-10-02,High,25,Rejected,73191.48,0.588,3
+REQ0349,Urban Administration,Pension Support,2025-01-21,Low,10,Approved,392763.39,0.806,3
+REQ0350,Urban Administration,Health Coverage,2025-09-03,Low,6,Pending,186434.61,0.923,3
+REQ0351,Health,Health Coverage,2025-03-02,High,8,Pending,461498.58,0.788,4
+REQ0352,Social Welfare,Health Coverage,2025-07-23,Low,3,Approved,398981.25,0.59,3
+REQ0353,Urban Administration,Water Supply,2025-07-03,Medium,8,Approved,280767.44,0.663,4
+REQ0354,Revenue,Water Supply,2025-08-29,Medium,6,Pending,190814.91,0.379,4
+REQ0355,Health,Water Supply,2025-03-16,Low,1,Approved,470641.21,0.715,5
+REQ0356,Rural Development,Scholarship Support,2025-03-20,Low,11,Approved,220927.9,0.875,4
+REQ0357,Rural Development,Pension Support,2025-12-02,High,25,Approved,393512.28,0.658,4
+REQ0358,Social Welfare,Water Supply,2025-09-09,Medium,13,Approved,407738.98,0.457,5
+REQ0359,Social Welfare,Pension Support,2025-09-08,Low,7,Pending,495645.59,0.953,3
+REQ0360,Urban Administration,Housing Assistance,2025-02-08,High,25,Approved,52872.72,0.437,4
+REQ0361,Social Welfare,Health Coverage,2025-02-04,High,26,Approved,148423.85,0.637,3
+REQ0362,Revenue,Pension Support,2025-11-23,High,8,Pending,346677.95,0.36,4
+REQ0363,Urban Administration,Pension Support,2025-07-30,Low,9,Approved,374986.72,0.688,4
+REQ0364,Education,Housing Assistance,2025-09-15,High,23,Approved,412775.46,0.923,4
+REQ0365,Revenue,Housing Assistance,2025-09-26,Low,5,Approved,328901.38,0.509,3
+REQ0366,Education,Scholarship Support,2025-07-23,Low,5,Approved,232712.33,0.706,3
+REQ0367,Social Welfare,Health Coverage,2025-06-03,High,27,Rejected,86277.61,0.975,2
+REQ0368,Social Welfare,Housing Assistance,2025-02-17,Medium,19,Approved,298715.65,0.385,4
+REQ0369,Revenue,Water Supply,2025-03-29,Low,9,Approved,245259.34,0.844,5
+REQ0370,Urban Administration,Housing Assistance,2025-09-28,Low,17,Approved,455572.83,0.786,5
+REQ0371,Urban Administration,Rural Employment,2025-05-19,Low,1,Pending,454690.24,0.705,2
+REQ0372,Revenue,Health Coverage,2025-06-11,Low,4,Pending,114886.2,0.867,3
+REQ0373,Rural Development,Housing Assistance,2025-06-03,Low,12,Approved,305013.16,0.885,3
+REQ0374,Social Welfare,Pension Support,2025-06-19,Medium,14,Rejected,112977.77,0.973,2
+REQ0375,Social Welfare,Housing Assistance,2025-09-14,High,1,Pending,93958.6,0.496,2
+REQ0376,Revenue,Scholarship Support,2025-11-06,High,7,Pending,486014.24,0.556,2
+REQ0377,Social Welfare,Scholarship Support,2025-08-19,Medium,9,Approved,298866.98,0.587,5
+REQ0378,Health,Water Supply,2025-10-27,High,19,Approved,397475.33,0.536,5
+REQ0379,Health,Water Supply,2025-02-07,Low,8,Approved,221000.0,0.844,4
+REQ0380,Health,Water Supply,2025-07-19,Medium,8,Approved,91184.19,0.944,5
+REQ0381,Rural Development,Scholarship Support,2025-05-19,Low,7,Approved,134326.3,0.633,4
+REQ0382,Urban Administration,Pension Support,2025-07-28,Low,21,Approved,209261.43,0.409,4
+REQ0383,Urban Administration,Scholarship Support,2025-07-17,Low,14,Approved,224509.8,0.403,3
+REQ0384,Urban Administration,Health Coverage,2025-10-20,High,26,Approved,221329.41,0.437,5
+REQ0385,Education,Scholarship Support,2025-09-10,Low,1,Approved,245604.32,0.615,5
+REQ0386,Rural Development,Housing Assistance,2025-07-04,Medium,8,Pending,317212.88,0.473,3
+REQ0387,Revenue,Health Coverage,2025-06-05,Low,6,Pending,428726.02,0.589,4
+REQ0388,Education,Rural Employment,2025-06-21,Medium,15,Rejected,436778.81,0.964,2
+REQ0389,Health,Scholarship Support,2025-06-14,High,4,Pending,265554.38,0.462,3
+REQ0390,Rural Development,Scholarship Support,2025-05-30,High,27,Rejected,270953.29,0.713,3
+REQ0391,Health,Scholarship Support,2025-07-12,Medium,13,Rejected,226820.81,0.422,2
+REQ0392,Urban Administration,Health Coverage,2025-10-31,High,28,Approved,395428.06,0.367,4
+REQ0393,Social Welfare,Rural Employment,2025-12-29,Low,9,Approved,181099.04,0.786,5
+REQ0394,Rural Development,Water Supply,2025-09-13,Low,14,Approved,158909.53,0.765,4
+REQ0395,Social Welfare,Rural Employment,2025-07-13,Low,6,Approved,319070.23,0.717,3
+REQ0396,Urban Administration,Pension Support,2025-12-21,Medium,18,Approved,405824.41,0.577,4
+REQ0397,Urban Administration,Pension Support,2025-11-23,Low,10,Approved,161703.94,0.769,3
+REQ0398,Health,Water Supply,2025-11-10,Low,1,Approved,340264.04,0.757,5
+REQ0399,Education,Rural Employment,2025-02-24,Low,4,Approved,149900.49,0.821,5
+REQ0400,Urban Administration,Pension Support,2025-12-19,High,27,Approved,218353.81,0.642,4
+REQ0401,Social Welfare,Pension Support,2025-12-20,High,29,Approved,498966.23,0.654,4
+REQ0402,Education,Rural Employment,2025-02-13,Low,5,Rejected,378567.83,0.569,3
+REQ0403,Education,Rural Employment,2025-04-16,High,20,Approved,264273.14,0.626,4
+REQ0404,Social Welfare,Rural Employment,2025-06-13,Low,8,Approved,414583.67,0.423,4
+REQ0405,Education,Water Supply,2025-02-25,High,29,Rejected,468465.1,0.817,2
+REQ0406,Urban Administration,Health Coverage,2025-10-10,Low,8,Approved,241866.22,0.641,4
+REQ0407,Rural Development,Water Supply,2025-04-05,Low,17,Approved,244460.5,0.368,4
+REQ0408,Urban Administration,Health Coverage,2025-08-19,High,32,Approved,52002.52,0.485,3
+REQ0409,Education,Water Supply,2025-02-02,High,24,Approved,442390.7,0.468,5
+REQ0410,Education,Health Coverage,2025-08-23,Low,5,Approved,438186.45,0.682,5
+REQ0411,Social Welfare,Scholarship Support,2025-11-02,Medium,11,Approved,314152.12,0.569,5
+REQ0412,Rural Development,Pension Support,2025-03-30,High,39,Rejected,183850.18,0.737,3
+REQ0413,Revenue,Water Supply,2025-03-10,Medium,12,Approved,187421.0,0.465,5
+REQ0414,Social Welfare,Health Coverage,2025-09-19,Medium,21,Approved,112040.28,0.592,4
+REQ0415,Health,Rural Employment,2025-11-22,High,21,Rejected,340367.04,0.98,3
+REQ0416,Urban Administration,Health Coverage,2025-09-08,Medium,9,Approved,191561.01,0.634,3
+REQ0417,Revenue,Scholarship Support,2025-01-05,Medium,9,Approved,416847.17,0.957,3
+REQ0418,Urban Administration,Water Supply,2025-09-11,Medium,15,Rejected,237033.7,0.879,3
+REQ0419,Rural Development,Health Coverage,2025-02-12,High,35,Approved,392475.48,0.534,3
+REQ0420,Education,Health Coverage,2025-10-03,Medium,16,Approved,255794.62,0.818,4
+REQ0421,Rural Development,Pension Support,2025-09-19,Low,9,Approved,170550.01,0.692,5
+REQ0422,Education,Pension Support,2025-01-22,High,17,Approved,148343.87,0.618,4
+REQ0423,Social Welfare,Water Supply,2025-05-07,Medium,1,Pending,252379.55,0.57,3
+REQ0424,Revenue,Rural Employment,2025-03-02,Low,9,Approved,381925.84,0.784,5
+REQ0425,Social Welfare,Pension Support,2025-11-20,Medium,10,Approved,112655.73,0.48,4
+REQ0426,Health,Housing Assistance,2025-10-19,Medium,9,Approved,318585.96,0.456,4
+REQ0427,Social Welfare,Scholarship Support,2025-05-29,High,21,Approved,436107.58,0.971,5
+REQ0428,Social Welfare,Housing Assistance,2025-03-11,Medium,5,Pending,440171.42,0.43,3
+REQ0429,Health,Health Coverage,2025-03-16,High,19,Approved,161399.63,0.881,4
+REQ0430,Rural Development,Rural Employment,2025-03-14,High,25,Approved,332515.77,0.586,5
+REQ0431,Revenue,Water Supply,2025-02-17,Medium,16,Approved,175201.56,0.94,3
+REQ0432,Education,Rural Employment,2025-09-07,Medium,19,Approved,441008.49,0.884,5
+REQ0433,Revenue,Water Supply,2025-08-23,High,22,Approved,211200.23,0.39,4
+REQ0434,Urban Administration,Rural Employment,2025-04-22,Medium,17,Rejected,272621.73,0.553,3
+REQ0435,Education,Scholarship Support,2025-10-08,High,26,Approved,433590.16,0.847,5
+REQ0436,Social Welfare,Housing Assistance,2025-01-24,Low,6,Approved,426515.98,0.36,3
+REQ0437,Health,Rural Employment,2025-08-22,Low,1,Pending,141043.19,0.784,2
+REQ0438,Health,Water Supply,2025-06-04,Low,5,Pending,92002.99,0.577,4
+REQ0439,Revenue,Scholarship Support,2025-12-07,High,23,Approved,228353.71,0.542,4
+REQ0440,Social Welfare,Health Coverage,2025-08-08,High,24,Approved,92832.66,0.484,5
+REQ0441,Revenue,Health Coverage,2025-10-31,Low,20,Approved,250280.09,0.355,4
+REQ0442,Education,Housing Assistance,2025-08-05,High,20,Approved,81872.74,0.591,5
+REQ0443,Social Welfare,Housing Assistance,2025-02-22,Medium,17,Approved,184664.9,0.591,5
+REQ0444,Health,Water Supply,2025-12-13,Low,8,Approved,303481.05,0.735,4
+REQ0445,Health,Rural Employment,2025-06-29,High,26,Approved,386720.98,0.93,5
+REQ0446,Urban Administration,Water Supply,2025-08-15,Low,13,Approved,95209.3,0.824,4
+REQ0447,Urban Administration,Water Supply,2025-07-16,Medium,6,Pending,405984.5,0.506,4
+REQ0448,Social Welfare,Housing Assistance,2025-05-08,High,31,Approved,374530.84,0.53,5
+REQ0449,Social Welfare,Housing Assistance,2025-12-04,Medium,13,Approved,323117.09,0.469,4
+REQ0450,Rural Development,Scholarship Support,2025-11-27,Low,16,Rejected,407200.11,0.501,2
+REQ0451,Rural Development,Housing Assistance,2025-05-04,Medium,18,Approved,81955.4,0.91,4
+REQ0452,Revenue,Scholarship Support,2025-06-12,Low,8,Approved,427537.99,0.615,5
+REQ0453,Urban Administration,Water Supply,2025-03-30,Medium,2,Pending,57510.23,0.393,3
+REQ0454,Education,Health Coverage,2025-01-21,Low,1,Pending,277974.77,0.746,4
+REQ0455,Urban Administration,Rural Employment,2025-08-05,High,30,Approved,338241.78,0.689,5
+REQ0456,Health,Scholarship Support,2025-02-12,Medium,11,Approved,464416.19,0.964,4
+REQ0457,Health,Pension Support,2025-06-17,Medium,14,Approved,393450.86,0.759,5
+REQ0458,Social Welfare,Housing Assistance,2025-06-08,High,24,Approved,479042.59,0.5,4
+REQ0459,Health,Housing Assistance,2025-08-11,Low,9,Approved,323974.58,0.545,4
+REQ0460,Social Welfare,Water Supply,2025-03-31,Low,4,Approved,111745.31,0.357,4
+REQ0461,Rural Development,Scholarship Support,2025-09-25,High,33,Rejected,374344.48,0.455,2
+REQ0462,Health,Water Supply,2025-05-18,High,1,Pending,200754.96,0.62,2
+REQ0463,Urban Administration,Housing Assistance,2025-05-15,High,2,Pending,273266.41,0.672,2
+REQ0464,Revenue,Rural Employment,2025-10-18,Low,5,Approved,164802.24,0.415,4
+REQ0465,Urban Administration,Water Supply,2025-03-01,Low,16,Rejected,51155.83,0.891,3
+REQ0466,Revenue,Health Coverage,2025-01-24,Medium,12,Approved,464101.95,0.463,5
+REQ0467,Revenue,Pension Support,2025-12-02,Medium,7,Approved,161718.43,0.927,2
+REQ0468,Education,Scholarship Support,2025-02-09,High,25,Approved,275918.42,0.918,4
+REQ0469,Health,Health Coverage,2025-09-22,Low,1,Pending,444646.06,0.896,4
+REQ0470,Education,Scholarship Support,2025-02-14,High,24,Approved,216013.71,0.534,4
+REQ0471,Education,Water Supply,2025-11-15,Low,1,Approved,316260.92,0.661,5
+REQ0472,Health,Water Supply,2025-10-07,Low,9,Approved,469578.89,0.365,4
+REQ0473,Urban Administration,Scholarship Support,2025-11-22,High,6,Pending,50657.92,0.764,2
+REQ0474,Social Welfare,Water Supply,2025-06-07,Low,1,Approved,492402.08,0.614,3
+REQ0475,Revenue,Health Coverage,2025-12-31,Medium,14,Approved,464573.48,0.915,4
+REQ0476,Urban Administration,Rural Employment,2025-12-25,Medium,14,Approved,386554.73,0.716,4
+REQ0477,Urban Administration,Health Coverage,2025-11-23,Medium,9,Approved,305519.33,0.624,5
+REQ0478,Health,Health Coverage,2025-05-30,Medium,7,Pending,365326.52,0.813,4
+REQ0479,Education,Rural Employment,2025-05-20,Low,6,Approved,141220.68,0.841,4
+REQ0480,Urban Administration,Housing Assistance,2025-03-21,Low,11,Approved,259724.8,0.606,4
+REQ0481,Urban Administration,Scholarship Support,2025-04-17,Medium,19,Approved,169253.57,0.426,5
+REQ0482,Health,Water Supply,2025-06-05,High,24,Rejected,68148.41,0.877,4
+REQ0483,Education,Health Coverage,2025-02-16,High,22,Approved,210084.24,0.673,5
+REQ0484,Social Welfare,Scholarship Support,2025-05-14,Low,3,Approved,231976.5,0.635,5
+REQ0485,Social Welfare,Pension Support,2025-05-08,Low,6,Approved,411753.54,0.438,3
+REQ0486,Revenue,Housing Assistance,2025-04-24,Low,8,Approved,230261.81,0.782,3
+REQ0487,Social Welfare,Housing Assistance,2025-10-26,High,29,Approved,415736.19,0.364,3
+REQ0488,Revenue,Health Coverage,2025-11-27,Medium,12,Rejected,91390.39,0.884,1
+REQ0489,Education,Housing Assistance,2025-01-22,Medium,9,Approved,465859.28,0.623,2
+REQ0490,Social Welfare,Rural Employment,2025-09-12,Low,1,Approved,241998.81,0.573,5
+REQ0491,Health,Scholarship Support,2025-05-24,Medium,1,Pending,326347.96,0.739,3
+REQ0492,Social Welfare,Scholarship Support,2025-09-13,Medium,8,Pending,77440.58,0.526,3
+REQ0493,Health,Rural Employment,2025-04-13,High,9,Pending,162116.49,0.976,2
+REQ0494,Urban Administration,Housing Assistance,2025-07-15,High,34,Approved,295033.01,0.655,5
+REQ0495,Urban Administration,Pension Support,2025-06-14,Medium,14,Approved,61728.34,0.726,4
+REQ0496,Revenue,Scholarship Support,2025-01-30,Medium,16,Approved,395078.98,0.98,2
+REQ0497,Health,Housing Assistance,2025-05-07,High,22,Approved,290160.3,0.848,3
+REQ0498,Social Welfare,Housing Assistance,2025-04-23,High,19,Rejected,408825.81,0.574,3
+REQ0499,Health,Health Coverage,2025-05-02,High,32,Approved,382147.3,0.576,5
+REQ0500,Urban Administration,Housing Assistance,2025-12-27,High,24,Approved,305443.11,0.44,4
+REQ0501,Health,Rural Employment,2025-10-05,Medium,19,Approved,67083.68,0.385,5
+REQ0502,Urban Administration,Health Coverage,2025-01-11,High,27,Approved,199280.3,0.737,3
+REQ0503,Health,Scholarship Support,2025-04-01,Medium,16,Approved,116470.41,0.794,4
+REQ0504,Health,Housing Assistance,2025-09-27,Medium,6,Pending,367042.1,0.767,4
+REQ0505,Urban Administration,Housing Assistance,2025-06-22,Medium,21,Approved,489137.3,0.811,4
+REQ0506,Rural Development,Water Supply,2025-09-07,High,34,Approved,368232.31,0.704,4
+REQ0507,Urban Administration,Scholarship Support,2025-04-25,High,37,Approved,128908.23,0.543,3
+REQ0508,Social Welfare,Scholarship Support,2025-03-07,Low,15,Rejected,476954.65,0.948,3
+REQ0509,Rural Development,Pension Support,2025-01-17,Low,6,Approved,464467.2,0.96,4
+REQ0510,Health,Water Supply,2025-10-17,Low,3,Pending,199025.79,0.399,3
+REQ0511,Education,Scholarship Support,2025-03-27,High,2,Pending,419747.81,0.772,3
+REQ0512,Social Welfare,Scholarship Support,2025-08-17,Low,6,Approved,162293.39,0.393,5
+REQ0513,Education,Housing Assistance,2025-01-01,Low,13,Approved,379663.02,0.961,4
+REQ0514,Rural Development,Rural Employment,2025-07-13,Medium,17,Approved,95642.85,0.652,4
+REQ0515,Urban Administration,Water Supply,2025-12-18,Low,12,Approved,83169.23,0.883,3
+REQ0516,Education,Housing Assistance,2025-06-13,Medium,2,Pending,203813.69,0.909,2
+REQ0517,Health,Water Supply,2025-02-08,High,2,Pending,202077.76,0.971,4
+REQ0518,Rural Development,Water Supply,2025-01-16,Medium,3,Pending,323292.93,0.624,4
+REQ0519,Revenue,Housing Assistance,2025-06-19,Low,1,Pending,363738.52,0.805,2
+REQ0520,Social Welfare,Pension Support,2025-05-16,High,26,Approved,156896.73,0.381,5
+REQ0521,Urban Administration,Pension Support,2025-09-09,Low,17,Approved,51717.01,0.405,4
+REQ0522,Social Welfare,Water Supply,2025-11-04,Medium,19,Approved,61581.06,0.458,4
+REQ0523,Education,Housing Assistance,2025-08-31,Low,4,Approved,228860.31,0.658,5
+REQ0524,Social Welfare,Scholarship Support,2025-02-16,High,28,Approved,133196.55,0.908,3
+REQ0525,Education,Health Coverage,2025-08-17,Low,12,Approved,259276.08,0.493,5
+REQ0526,Education,Pension Support,2025-02-01,Low,1,Rejected,350360.81,0.404,3
+REQ0527,Education,Pension Support,2025-07-31,High,25,Approved,77442.69,0.594,4
+REQ0528,Urban Administration,Rural Employment,2025-10-02,High,8,Pending,307721.43,0.498,2
+REQ0529,Education,Housing Assistance,2025-07-22,High,22,Approved,307048.97,0.676,5
+REQ0530,Urban Administration,Water Supply,2025-11-14,Low,11,Approved,390734.94,0.459,4
+REQ0531,Health,Health Coverage,2025-04-09,Low,9,Approved,85265.83,0.78,2
+REQ0532,Health,Water Supply,2025-03-17,High,29,Approved,459862.02,0.926,3
+REQ0533,Revenue,Housing Assistance,2025-07-18,High,24,Approved,196757.06,0.524,3
+REQ0534,Rural Development,Housing Assistance,2025-12-25,High,21,Approved,401758.55,0.421,5
+REQ0535,Health,Health Coverage,2025-10-18,High,21,Approved,484174.25,0.413,4
+REQ0536,Revenue,Pension Support,2025-02-21,Medium,6,Pending,445052.1,0.516,3
+REQ0537,Social Welfare,Rural Employment,2025-10-20,High,25,Approved,127489.88,0.604,3
+REQ0538,Urban Administration,Pension Support,2025-12-15,High,31,Approved,228106.73,0.904,4
+REQ0539,Social Welfare,Health Coverage,2025-01-26,High,17,Approved,170862.96,0.585,4
+REQ0540,Education,Scholarship Support,2025-06-09,Medium,19,Rejected,436205.65,0.781,4
+REQ0541,Health,Health Coverage,2025-06-03,High,22,Approved,421620.5,0.52,4
+REQ0542,Rural Development,Pension Support,2025-11-27,Low,8,Approved,145125.73,0.869,5
+REQ0543,Social Welfare,Rural Employment,2025-09-22,Medium,15,Rejected,281871.37,0.45,3
+REQ0544,Education,Water Supply,2025-09-17,Medium,17,Approved,433082.9,0.904,4
+REQ0545,Revenue,Health Coverage,2025-04-09,Low,6,Rejected,162270.62,0.638,3
+REQ0546,Education,Water Supply,2025-04-12,Medium,11,Approved,258898.31,0.6,4
+REQ0547,Revenue,Water Supply,2025-01-16,Low,11,Approved,317319.62,0.462,4
+REQ0548,Rural Development,Pension Support,2025-10-10,Medium,20,Approved,426944.2,0.513,4
+REQ0549,Social Welfare,Housing Assistance,2025-05-26,Low,7,Approved,123308.33,0.711,2
+REQ0550,Health,Health Coverage,2025-11-28,Low,10,Approved,171087.61,0.608,4
+REQ0551,Revenue,Water Supply,2025-01-05,Medium,3,Pending,320513.88,0.355,1
+REQ0552,Education,Pension Support,2025-06-06,High,5,Pending,240713.06,0.587,3
+REQ0553,Education,Rural Employment,2025-05-10,Low,10,Approved,354738.27,0.869,3
+REQ0554,Rural Development,Pension Support,2025-02-22,Low,13,Approved,348059.95,0.881,3
+REQ0555,Education,Pension Support,2025-11-28,High,19,Approved,184314.17,0.418,5
+REQ0556,Revenue,Scholarship Support,2025-05-22,High,25,Approved,174598.22,0.763,4
+REQ0557,Social Welfare,Scholarship Support,2025-04-07,Low,11,Approved,158135.93,0.386,4
+REQ0558,Urban Administration,Rural Employment,2025-12-05,Medium,16,Rejected,374577.44,0.763,3
+REQ0559,Education,Scholarship Support,2025-08-03,Medium,24,Approved,65893.55,0.796,4
+REQ0560,Urban Administration,Health Coverage,2025-06-25,High,28,Rejected,358843.15,0.752,4
+REQ0561,Rural Development,Water Supply,2025-07-03,High,33,Approved,126494.0,0.764,5
+REQ0562,Urban Administration,Health Coverage,2025-05-31,Low,12,Approved,383413.5,0.807,3
+REQ0563,Urban Administration,Health Coverage,2025-12-15,Medium,24,Approved,150014.08,0.491,3
+REQ0564,Education,Rural Employment,2025-06-19,Medium,13,Approved,182323.0,0.886,3
+REQ0565,Rural Development,Housing Assistance,2025-11-21,High,27,Approved,329294.61,0.647,4
+REQ0566,Health,Pension Support,2025-03-03,High,25,Approved,184260.09,0.384,4
+REQ0567,Health,Health Coverage,2025-04-13,Medium,21,Approved,306231.61,0.921,4
+REQ0568,Rural Development,Health Coverage,2025-06-11,High,26,Approved,86365.16,0.56,5
+REQ0569,Health,Scholarship Support,2025-11-21,Low,11,Approved,173087.54,0.83,3
+REQ0570,Health,Pension Support,2025-03-23,Medium,15,Rejected,400888.61,0.432,4
+REQ0571,Rural Development,Water Supply,2025-08-08,Medium,15,Approved,264830.12,0.353,5
+REQ0572,Urban Administration,Health Coverage,2025-07-11,Low,8,Pending,135759.52,0.776,3
+REQ0573,Social Welfare,Water Supply,2025-05-08,Low,6,Rejected,204957.4,0.431,3
+REQ0574,Rural Development,Pension Support,2025-10-29,Medium,11,Approved,420729.72,0.538,3
+REQ0575,Education,Rural Employment,2025-09-24,High,30,Approved,245149.35,0.783,3
+REQ0576,Health,Scholarship Support,2025-09-08,Medium,8,Rejected,124197.58,0.921,1
+REQ0577,Rural Development,Housing Assistance,2025-04-27,Low,6,Rejected,109042.6,0.812,2
+REQ0578,Urban Administration,Pension Support,2025-03-28,Low,17,Approved,342743.17,0.374,5
+REQ0579,Social Welfare,Scholarship Support,2025-10-01,High,21,Approved,497606.11,0.767,5
+REQ0580,Social Welfare,Housing Assistance,2025-01-25,High,29,Approved,249941.43,0.428,4
+REQ0581,Education,Rural Employment,2025-12-26,Low,1,Approved,358583.01,0.356,5
+REQ0582,Rural Development,Water Supply,2025-02-21,High,21,Approved,330259.0,0.791,3
+REQ0583,Rural Development,Housing Assistance,2025-09-19,High,33,Approved,177218.05,0.844,5
+REQ0584,Rural Development,Health Coverage,2025-11-08,Low,16,Rejected,424174.47,0.963,3
+REQ0585,Education,Water Supply,2025-07-29,Medium,14,Approved,296662.44,0.924,5
+REQ0586,Social Welfare,Rural Employment,2025-06-19,Low,10,Approved,352234.91,0.921,4
+REQ0587,Urban Administration,Water Supply,2025-09-10,Low,9,Pending,83771.7,0.806,3
+REQ0588,Education,Water Supply,2025-04-29,Medium,5,Pending,168856.26,0.382,3
+REQ0589,Health,Housing Assistance,2025-05-29,Medium,4,Rejected,190718.2,0.815,3
+REQ0590,Revenue,Housing Assistance,2025-01-05,Low,3,Approved,126730.52,0.575,3
+REQ0591,Rural Development,Pension Support,2025-05-18,High,28,Approved,416733.93,0.465,5
+REQ0592,Rural Development,Rural Employment,2025-08-22,Medium,21,Rejected,360456.09,0.651,2
+REQ0593,Rural Development,Water Supply,2025-03-27,Low,5,Approved,376885.0,0.968,5
+REQ0594,Health,Housing Assistance,2025-08-02,High,19,Approved,306024.54,0.626,4
+REQ0595,Urban Administration,Rural Employment,2025-07-03,High,29,Approved,358008.86,0.878,3
+REQ0596,Health,Rural Employment,2025-09-07,Low,6,Pending,70687.55,0.515,2
+REQ0597,Education,Housing Assistance,2025-12-27,High,19,Approved,384630.72,0.806,4
+REQ0598,Health,Water Supply,2025-06-23,High,16,Approved,365261.08,0.41,4
+REQ0599,Social Welfare,Water Supply,2025-05-08,Medium,13,Approved,354333.01,0.592,4
+REQ0600,Urban Administration,Pension Support,2025-01-28,Low,10,Approved,120617.32,0.885,5
